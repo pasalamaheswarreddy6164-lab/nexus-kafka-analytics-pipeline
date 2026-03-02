@@ -1,0 +1,25 @@
+name: NEXUS_KAFKA_DBT
+version: 1.0.0
+config-version: 2
+
+profile: NEXUS_KAFKA_DBT
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+
+models:
+  NEXUS_KAFKA_DBT:
+
+    staging:
+      +materialized: view
+      +schema: NEXUSSCHEMA
+
+    intermediate:
+      +materialized: view
+      +schema: NEXUSSCHEMA
+
+    mart:
+      +materialized: table
+      +schema: NEXUSSCHEMA

@@ -1,0 +1,6 @@
+pyhton -m venv environment 
+virtualenv environment                                                                
+environment/Scripts/activate
+dbt init #name
+pip install dbt-snowflake==1.9.0 
+mkdir %userprofile%\.dbt

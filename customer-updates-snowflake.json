@@ -1,0 +1,26 @@
+{
+  "name": "snowflake-customer-updates",
+  "config": {
+    "connector.class": "com.snowflake.kafka.connector.SnowflakeSinkConnector",
+    "tasks.max": "1",
+    "topics": "customer-updates",
+ 
+    "snowflake.url.name": "GDFJGEZ-SN68916.snowflakecomputing.com",
+    "snowflake.user.name": "KAFKA_CONNECT_USER",
+    "snowflake.topic2table.map": "ustomer-updates:customer_updates_raw",
+ 
+    "snowflake.private.key": "MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQC4WqF+5/J2csa8culNVISalm0FCS3a/HRIP4aINlAgCSvudt5lcNVy6k0FH1cee62Fo8HvMfBRuunvHiSFTMhBI1WKy/jAbufbPz5nViNF3wmEDQZTz1oVdnU5SMLBAHV92JKqCLrPFgIAeJzE/tH4XOBvyYqTD1BK3MbnDtA8lELWSVb/8s+NlTnwuuzhWfx7j/st9V87QLJvUInsJ3jZNMha08ZH6BmuZiN/dkiWkd4Sq6dBmdcFiTDsHfsn43eho0i3hNiFqYXecMgciONN6bou11W7PDhErLOBKa26pJZZ4ehfRXpKkMST9clXvYzFPISEEnPov6YkLRQUKZoTAgMBAAECggEADkO9AUPTSAUDiatekAQ9KnT/RId8S9iC6uA3eayyMHhlNNNvy+uaKIUmpoHRTOOG/rM4G1kC3mAXH9B2RPY2/ItOYCn+Om2adSWEn5xTqGFkrBoR5kRCFS0QTvlpUGPHs5AhcRSx17o9N2odv0R0XMJa/2tZ1J03ukMxBMnppPY2C2YiESlC3tMZqqpLiEMSEZ/HABl9mlny9KA38nC3cmuS+UKFaSvh/ltLxqOR3EfVFQ/D9JYhBjXs7WtYyPRR3hLIC7GswRXxSz2HTaQt3dFS87bUT2Mffbrd4GgE7xQucW2GxklmbxOOcvf26dzG3adtWqlbjik5ZSrzCcEoWQKBgQDzbDFB+YyBROMcgFXvkVf+l3esQl2fnI/z4de8UptiGIejq0iPSzgx2dRqWSF+R8nB9f/ZtJfCxrM6WffveEnCXJtuvDsXzhGOgvDcnak6IuHs2ndFIZdPmboGsXrjCoUvUzceFp9ekJPOEbI2DlQCs1f+AYOmv3JBaIy9Aijt/wKBgQDB4R/VP/v8mRD/nYdB8QTAav5g/9y5N2ytddZE27J2NZgfV8d1MqOHZT1CHSA2THmXGCKjrroCQZ1qQsZ4gyuDK6fGrEvMy3Lkd62hU8mGCC//jvJdHyZ0aZrNw1HVyhCvfTP+PYij5+2j12h8BdS6j/wZw8vs8IUZSpPCaZS77QKBgBzGRlBZMm25eetNlFr8YF19BC19rtmGRVH7+WeOkEWZRrdnMO2XY64o5L4piRcHX2cpMDRI78Obf2Y/alqJapaqIcmGQKoAtvyUp+o8TNvNcc1wybaHUP6c2mueITuja7j7akGJRQ+FoaMzXlCbgvzKvHUPMsPMT7JBrJlPHw17AoGACsJoltgPLux7sgPW/sTWY6tMZKuuXyUBRfsVIgsjM0Y0JAEmE430302yAZpGMF08HjN7sKPAtOFZUA1WoFd/Ma9Zh0AGkN31iVJO83YH6AVKTJ9tOdfBtZIqwiKFxxyIooSLPx/BFn+Hg6EvrjpQnO3iqrdf+M08RbQK0S40z90CgYEAwkEuhoJbga87rNaTXGuvn6Lsp/ztHeOd/H2ILhHiBfyOoOSP67Zt6WM1jUPPP7Uz+ow/DFRI0f61a2HuwNFegGQtfKvcTobmuIn9wO15+Ub1dw9lTVAnh8+HJrYZBwNO9gltUZrdu09MNIKQZ56+R0oAgN0l3W9ZeXjvs87Ds14=",
+    "snowflake.database.name": "NEXUSDB",
+    "snowflake.schema.name": "RAW",
+    "snowflake.role.name": "ACCOUNTADMIN",
+    "snowflake.warehouse.name": "COMPUTE_WH",
+ 
+    "key.converter": "org.apache.kafka.connect.storage.StringConverter",
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": "false",
+    "snowflake.auto.create.tables": "true",
+ 
+    "buffer.count.records": "100",
+    "buffer.flush.time": "60"
+  }
+}
